@@ -1,5 +1,5 @@
 # Hi, I'm Laith Shehab 🚀
-### Technical Support & Automation Engineer | CTO at Strategic Alpha Ventures
+### Technical Support
 
 I design, deploy, and maintain self-hosted Linux infrastructure, containerized stacks, and automated enterprise workflows.
 
